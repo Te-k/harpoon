@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 
+- Added the [Criminal IP plugin](https://github.com/Te-k/harpoon/issues/184)
 - Upgrade lxml to 4.6.2 and pycrtsh to 0.3.4 following a security issue in lxml
 
 ## 0.1.6 - 2020-12-17
