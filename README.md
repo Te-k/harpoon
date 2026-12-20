@@ -58,6 +58,7 @@ After configuration the following plugins are available within the `harpoon` com
     certspotter         Get certificates from https://sslmate.com/certspotter
     circl               Request the CIRCL passive DNS database
     config              Configure Harpoon
+    criminalip          Request Criminal IP API
     crtsh               Search in https://crt.sh/ (Certificate Transparency database)
     cybercure           Search cybercure.ai intelligence database for specific indicators.
     dns                 Map DNS information for a domain or an IP
@@ -119,6 +120,7 @@ You can get information on each command with `harpoon help COMMAND`
 * [Censys](https://censys.io/register)
 * [CertSpotter](https://sslmate.com/certspotter/pricing) : paid plans provide search in expired certificates (little interests imho, just use crtsh or censys). You don't need an account for current certificates
 * [CIRCL Passive DNS](https://www.circl.lu/services/passive-dns/)
+* [Criminal IP](https://www.criminalip.io/)
 * [Farsight Dnsdb](https://www.farsightsecurity.com/dnsdb-community-edition/)
 * [FullContact](https://dashboard.fullcontact.com/register)
 * [GreyNoise](https://viz.greynoise.io/account) : supports both Community and Enterprise API.  Use api_type config setting to specify which API type to use.  Both still require an API key to work.
