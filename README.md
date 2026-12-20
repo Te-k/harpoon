@@ -106,6 +106,7 @@ After configuration the following plugins are available within the `harpoon` com
     urlhaus             Request urlhaus.abuse.ch API
     urlscan             Search and submit urls to urlscan.io
     vt                  Request Virus Total API
+    wigle               Search WiGLE wireless network database (https://wigle.net/)
     xforce              Query IBM Xforce Exchange API
     zetalytics          Search in Zetalytics database
 ```
@@ -145,6 +146,7 @@ You can get information on each command with `harpoon help COMMAND`
 * [UrlHaus](https://urlhaus.abuse.ch/api/#account)
 * [UrlScan](https://urlscan.io/)
 * Virus Total : for public, create an account and get the API key in the [Settings page](https://www.virustotal.com/#/settings/apikey)
+* [WiGLE](https://wigle.net/) : API Name and API Token are available on your [account page](https://wigle.net/account)
 * [Zetalytics](https://zetalytics.com/)
 
 ## Contributions
