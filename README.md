@@ -106,6 +106,7 @@ After configuration the following plugins are available within the `harpoon` com
     urlhaus             Request urlhaus.abuse.ch API
     urlscan             Search and submit urls to urlscan.io
     vt                  Request Virus Total API
+    whoisfreaks         Request Whoisfreaks WHOIS, WHOIS history, reverse WHOIS, DNS history and subdomains
     xforce              Query IBM Xforce Exchange API
     zetalytics          Search in Zetalytics database
 ```
@@ -145,6 +146,7 @@ You can get information on each command with `harpoon help COMMAND`
 * [UrlHaus](https://urlhaus.abuse.ch/api/#account)
 * [UrlScan](https://urlscan.io/)
 * Virus Total : for public, create an account and get the API key in the [Settings page](https://www.virustotal.com/#/settings/apikey)
+* [Whoisfreaks](https://whoisfreaks.com/) : 500 free credits on signup
 * [Zetalytics](https://zetalytics.com/)
 
 ## Contributions
