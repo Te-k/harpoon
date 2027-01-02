@@ -72,6 +72,7 @@ After configuration the following plugins are available within the `harpoon` com
     hunter              Request hunter.io information through the API
     hybrid              Requests Hybrid Analysis platform
     intel               Gather information on a domain
+    internetdata        Request InternetData information
     ip                  Gather information on an IP address
     ipinfo              Request ipinfo.io information
     ip2locationio       Request IP2Location.io information
@@ -126,6 +127,7 @@ You can get information on each command with `harpoon help COMMAND`
 * [Hunter](https://hunter.io/users/sign_up)
 * [Hybrid Analysis](https://www.hybrid-analysis.com/apikeys/info)
 * [IBM Xforce Exchange](https://exchange.xforce.ibmcloud.com/settings/api)
+* [InternetData](https://app.internetdata.io/) : works without a key too
 * [ipinfo.io](https://ipinfo.io/)
 * [IP2Location.io](https://www.ip2location.io/)
 * [Koodous](https://koodous.com/)
